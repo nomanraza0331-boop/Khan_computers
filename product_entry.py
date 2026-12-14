@@ -26,11 +26,11 @@ def open_product_int():
     Product_Price=Entry(root,font=("Calisto MT", 15),width=15)
     Product_Price.grid(row=3,column=1,padx=10,pady=10)
 
-    #Product QYT
-    L34=Label(root,text="Product QYT:",font=("Calisto MT", 15),justify="left",anchor="w")
+    #Product Category
+    L34=Label(root,text="Product category:",font=("Calisto MT", 15),justify="left",anchor="w")
     L34.grid(row=4,column=0)
-    Product_qyt=Entry(root,font=("Calisto MT", 15),width=15)
-    Product_qyt.grid(row=4,column=1,padx=10,pady=10)
+    Product_category=Entry(root,font=("Calisto MT", 15),width=15)
+    Product_category.grid(row=4,column=1,padx=10,pady=10)
 
     B39=Button(root,text="Submit",font=("Calisto MT", 20))
     B39.grid(row=6,column=0,columnspan=2,padx=10,pady=10)
