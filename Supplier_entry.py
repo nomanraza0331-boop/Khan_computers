@@ -32,11 +32,11 @@ def open_supp_entry():
     supplier_Product=Entry(root,font=("Calisto MT", 15),width=15)
     supplier_Product.grid(row=4,column=1,padx=10,pady=10)
 
-    #Product QYt
-    L15=Label(root,text="Product QYT:",font=("Calisto MT", 15),justify="left",anchor="w")
-    L15.grid(row=5,column=0)
-    Product_qyt=Entry(root,font=("Calisto MT", 15),width=15)
-    Product_qyt.grid(row=5,column=1,padx=10,pady=10)
+    # #Product QYt
+    # L15=Label(root,text="Product QYT:",font=("Calisto MT", 15),justify="left",anchor="w")
+    # L15.grid(row=5,column=0)
+    # Product_qyt=Entry(root,font=("Calisto MT", 15),width=15)
+    # Product_qyt.grid(row=5,column=1,padx=10,pady=10)
 
 
     B50=Button(root,text="Submit",font=("Calisto MT", 20))

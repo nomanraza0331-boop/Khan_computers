@@ -33,11 +33,11 @@ def open_customer_int():
     order_Product=Entry(root,font=("Calisto MT", 15),width=15)
     order_Product.grid(row=4,column=1,padx=10,pady=10)
     
-    #Product QYt
-    L25=Label(root,text="Product QYT:",font=("Calisto MT", 15),justify="left",anchor="w")
+    #City
+    L25=Label(root,text="City:",font=("Calisto MT", 15),justify="left",anchor="w")
     L25.grid(row=5,column=0)
-    Product_qyt=Entry(root,font=("Calisto MT", 15),width=15)
-    Product_qyt.grid(row=5,column=1,padx=10,pady=10)
+    City=Entry(root,font=("Calisto MT", 15),width=15)
+    City.grid(row=5,column=1,padx=10,pady=10)
 
     B29=Button(root,text="Submit",font=("Calisto MT", 20))
     B29.grid(row=6,column=0,columnspan=2,padx=10,pady=10)

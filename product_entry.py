@@ -1,8 +1,40 @@
 from tkinter import *
+from db_script import conn
+from tkinter import messagebox
+
 
 def open_product_int():
     root=Tk()
     root.title("All products")
+    def sumbit_product():
+        pid = Product_id.get().strip()
+        pname = Product_name.get().strip()
+        P_Price = Product_Price.get().strip()
+        P_category = Product_category.get().strip()
+
+        if len(pid)==0 or len(pname)==0 or len(P_category)==0 or len(P_Price)==0:
+            messagebox.showwarning("ERROR","FILL THE ALL FILED ARE COMPURSARY")
+            return
+        else :
+            cursor = conn.cursor()
+            q = """
+            INSERT INTO products (pid, pname, P_Price, P_category)
+            VALUES (%s, %s, %s, %s)
+            """
+            pr = (pid, pname, P_Price, P_category)
+            cursor.execute(q,pr)
+            conn.commit()
+
+            a = '''SELECT * from products '''
+            cursor.execute(a)
+            for i in cursor.fetchall():
+                print(i)
+
+            Product_id.delete(0,END)  
+            Product_name.delete(0,END)
+            Product_Price.delete(0,END)
+            Product_category.delete(0,END)
+
     
     #heading
     H30=Label(root,text="Products",font=("Georgia",20,"bold"))
@@ -32,7 +64,7 @@ def open_product_int():
     Product_category=Entry(root,font=("Calisto MT", 15),width=15)
     Product_category.grid(row=4,column=1,padx=10,pady=10)
 
-    B39=Button(root,text="Submit",font=("Calisto MT", 20))
+    B39=Button(root,text="Submit",font=("Calisto MT", 20),command=sumbit_product)
     B39.grid(row=6,column=0,columnspan=2,padx=10,pady=10)
     
     root.mainloop()
