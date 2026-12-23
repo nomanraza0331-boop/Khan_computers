@@ -72,6 +72,24 @@ for x in cursor:
     print(x)
 '''
 
+#================sales order==============
+
+sales='''
+    CREATE TABLE sales order(
+    sales_id INT PRIMARY KEY,
+    p_id VARCHAR(50) NOT NULL,
+    c_id VARCHAR (50) NOT NULL,
+    sales_qyt VARCHAR (25) NOT NULL
+    sales_date
+    )
+'''
+'''
+cursor.execute(cust)
+cursor.execute("SHOW TABLES")
+for x in cursor:
+    print(x)
+    '''
+
 #==========SUPPLIER INSERT=========
 
 # supp_ins='''

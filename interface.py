@@ -1,5 +1,7 @@
 from tkinter import *
 from tkinter import  ttk,messagebox
+
+#==========================================
 from Supplier_entry import *
 from customer_entry import *
 from product_entry import *
@@ -7,7 +9,9 @@ from purchase_entry import *
 from list_of_supp import *
 from list_of_customer import *
 from list_of_product import *
-
+from sales_entry import *
+from sales_data import *
+#==========================================
 
 root=Tk()
 root.title("Khan_computers")
@@ -32,7 +36,13 @@ def display_list_of_cust():
 
 def display_list_of_prod():
     open_prod_list()
-    
+
+def display_sales_entry():
+    open_sales_entry()
+
+def display_sales_data():
+    open_sales_data()
+
 
 #=======================================================
 #Heading
@@ -66,15 +76,15 @@ B11=Button(root,text="List of products",font=("Calisto MT", 15),command=display_
 B11.grid(row=3,column=1,padx=10,pady=10)
 
 #sales Entry
-B5=Button(root,text="Sales Entry",font=("Calisto MT", 15))
+B5=Button(root,text="Sales Entry",font=("Calisto MT", 15),command=display_sales_entry)
 B5.grid(row=4,column=0,padx=10,pady=10)
 
-#Sales Order
-B7=Button(root,text="Sales Order",font=("Calisto MT", 15))
+#Sales data
+B7=Button(root,text="Sales data",font=("Calisto MT", 15),command=display_sales_data)
 B7.grid(row=4,column=1,padx=10,pady=10)
 
 #Exit button
-B12=Button(root,text="EXIT",font=("Calisto MT", 15))
+B12=Button(root,text="EXIT",font=("Calisto MT", 15),command=root.destroy)
 B12.grid(row=6,column=0,columnspan=2,padx=10,pady=10)
 
 root.mainloop()
