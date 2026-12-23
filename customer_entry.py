@@ -27,11 +27,11 @@ def open_customer_int():
     Customer_no=Entry(root,font=("Calisto MT", 15),width=15)
     Customer_no.grid(row=3,column=1,padx=10,pady=10)
 
-    #Suppliers product
-    L24=Label(root,text="Product_Name:",font=("Calisto MT", 15),justify="left",anchor="w")
-    L24.grid(row=4,column=0)
-    order_Product=Entry(root,font=("Calisto MT", 15),width=15)
-    order_Product.grid(row=4,column=1,padx=10,pady=10)
+    # #Suppliers product
+    # L24=Label(root,text="Product_Name:",font=("Calisto MT", 15),justify="left",anchor="w")
+    # L24.grid(row=4,column=0)
+    # order_Product=Entry(root,font=("Calisto MT", 15),width=15)
+    # order_Product.grid(row=4,column=1,padx=10,pady=10)
     
     #City
     L25=Label(root,text="City:",font=("Calisto MT", 15),justify="left",anchor="w")

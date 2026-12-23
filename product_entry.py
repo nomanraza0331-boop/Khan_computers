@@ -9,19 +9,19 @@ def open_product_int():
     def sumbit_product():
         pid = Product_id.get().strip()
         pname = Product_name.get().strip()
-        P_Price = Product_Price.get().strip()
-        P_category = Product_category.get().strip()
+        price = Product_Price.get().strip()
+        pcategory = Product_category.get().strip()
 
-        if len(pid)==0 or len(pname)==0 or len(P_category)==0 or len(P_Price)==0:
+        if len(pid)==0 or len(pname)==0 or len(price)==0 or len(pcategory)==0:
             messagebox.showwarning("ERROR","FILL THE ALL FILED ARE COMPURSARY")
             return
         else :
             cursor = conn.cursor()
             q = """
-            INSERT INTO products (pid, pname, P_Price, P_category)
+            INSERT INTO products(pid,pname,pcategory,price)
             VALUES (%s, %s, %s, %s)
             """
-            pr = (pid, pname, P_Price, P_category)
+            pr = (pid,pname,pcategory,price)
             cursor.execute(q,pr)
             conn.commit()
 
