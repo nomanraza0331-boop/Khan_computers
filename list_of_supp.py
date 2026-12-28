@@ -1,5 +1,6 @@
 from tkinter import *
 from tkinter import ttk
+from db_script import conn
 
 def open_supp_list():
     supp_list=Tk()
@@ -27,6 +28,15 @@ def open_supp_list():
 
     
     tree1.grid(row=1,column=0,padx=15,pady=15)
+
+    cursor2=conn.cursor()
+    q='''
+            SELECT * FROM suppliers
+            '''
+    cursor2.execute(q)
+    data=cursor2.fetchall()
+    for x in data:
+            tree1.insert("",END,values=x)
 
     B65=Button(supp_list,text="EXIT",font=("Calisto MT", 15),padx=30,command=supp_list.destroy)
     B65.grid(row=2,column=0,padx=25,pady=5)

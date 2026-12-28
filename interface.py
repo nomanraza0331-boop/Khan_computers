@@ -11,11 +11,11 @@ from list_of_customer import *
 from list_of_product import *
 from sales_entry import *
 from sales_data import *
-#==========================================
+#===========================================
 
 root=Tk()
 root.title("Khan_computers")
-#=========================FUNCTIONS====================
+#==============FUNCTIONS==============================
 def display_supp_entry():
     open_supp_entry()
 
@@ -43,8 +43,7 @@ def display_sales_entry():
 def display_sales_data():
     open_sales_data()
 
-
-#=======================================================
+#========================================================
 #Heading
 H1=Label(root,text="Khan_computers",font=("Georgia",20,"bold"))
 H1.grid(row=0, column=0, columnspan=3)
